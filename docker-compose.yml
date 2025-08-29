@@ -1,0 +1,28 @@
+version: '3.4'
+
+services:
+  typesense:
+    image: typesense/typesense:27.1
+    container_name: typesense-server
+    restart: unless-stopped
+    ports:
+      - "8108:8108"
+    volumes:
+      - ./data/typesense-data:/data
+    environment:
+      TYPESENSE_DATA_DIR: /data
+      TYPESENSE_API_KEY: ${TYPESENSE_API_KEY:-xyz}
+      TYPESENSE_ENABLE_CORS: true
+    command: '--data-dir /data --api-key=${TYPESENSE_API_KEY:-xyz} --enable-cors'
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8108/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 10s
+    networks:
+      - typesense-network
+
+networks:
+  typesense-network:
+    driver: bridge

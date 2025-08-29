@@ -1,0 +1,80 @@
+/* Minimal CSS for PDF RAG Assistant - Keep it simple */
+
+/* Just ensure text visibility with strong contrast */
+.user-message {
+    background-color: #e3f2fd;
+    color: #1565c0;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 0.5rem 0;
+    border-left: 4px solid #1976d2;
+    font-weight: 500;
+}
+
+.assistant-message {
+    background-color: #f5f5f5;
+    color: #212121;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 0.5rem 0;
+    border-left: 4px solid #424242;
+    font-weight: 400;
+}
+
+/* Simple source citation with better visibility */
+.source-citation {
+    background-color: #fff3e0;
+    padding: 0.8rem;
+    border-radius: 6px;
+    margin: 0.3rem 0;
+    border-left: 3px solid #f57c00;
+    color: #424242;
+}
+
+.source-filename {
+    font-weight: bold;
+    color: #d84315;
+    font-size: 0.9rem;
+}
+
+.source-preview {
+    color: #424242;
+    font-style: italic;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+/* Fix collection name and other UI spacing */
+.metric-container {
+    margin-bottom: 0.5rem;
+}
+
+/* Reduce spacing in general */
+.block-container {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+/* Collection name styling - make smaller */
+div[data-testid="metric-container"] p {
+    font-size: 0.75rem !important;
+    word-break: break-word;
+    line-height: 1.2;
+}
+
+/* System status section compact styling */
+div[data-testid="metric-container"] {
+    padding: 0.25rem 0;
+}
+
+/* Reduce header spacing */
+.main-header {
+    margin-bottom: 1rem;
+}
+
+/* Footer spacing */
+.footer-section {
+    margin-top: 1rem;
+    padding: 1rem 0;
+}

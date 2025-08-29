@@ -1,0 +1,29 @@
+# Core Framework
+langchain==0.3.24
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Google Gemini Integration
+langchain-google-genai==2.1.9
+
+# Typesense Vector Store
+typesense==0.21.0
+
+# Document Processing
+docling==2.16.0
+
+# Web Interface
+streamlit==1.47.0
+
+# Environment Management
+python-dotenv==1.0.1
+
+# Async Support
+aiofiles==24.1.0
+nest-asyncio==1.6.0
+
+# Utilities
+pandas==2.2.3
+numpy==2.1.3
+#hashlib-compat==1.0.1
